@@ -1,0 +1,26 @@
+# 민감정보
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 실제 접수대장
+data/*
+!data/.gitkeep
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS, 편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+# 작업 전 백업
+.backup/

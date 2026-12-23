@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#2F81F7"
+backgroundColor = "#070B14"
+secondaryBackgroundColor = "#0F1726"
+textColor = "#E6EDF7"
+# 외부 글꼴 서버에 접속하지 않도록 컴퓨터에 설치된 글꼴만 쓴다.
+font = "Apple SD Gothic Neo, Malgun Gothic, sans-serif"
+headingFont = "Apple SD Gothic Neo, Malgun Gothic, sans-serif"
+codeFont = "Menlo, Consolas, monospace"
+
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
